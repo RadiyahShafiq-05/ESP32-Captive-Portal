@@ -29,5 +29,5 @@ An educational cybersecurity project built using the ESP32 microcontroller. It d
 This project is intended strictly for authorized cybersecurity education and controlled laboratory demonstrations. Do not use it to impersonate third-party services, collect real credentials, or access networks without permission.
 
 ## Author
-Radiyah Shafiq
+Radiyah Shafiq &
 Abdur Rehman
